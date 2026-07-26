@@ -1,0 +1,1705 @@
+<!DOCTYPE html>
+<html lang="en" translate="no" class="notranslate">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="google" content="notranslate">
+    <meta name="theme-color" content="#173047">
+    <meta name="description" content="Joe Pereira Construction, Inc. is a Pawtucket, Rhode Island general contractor serving commercial construction, carpentry, drywall, and light-gauge framing needs.">
+    <meta name="application-name" content="Joe Pereira Construction">
+    <meta name="apple-mobile-web-app-title" content="JPC">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="msapplication-TileColor" content="#173047">
+    <meta name="msapplication-TileImage" content="app-icon-144x144.png">
+    <title>Joe Pereira Construction, Inc. | Pawtucket General Contractor</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="app-icon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="app-icon-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="app-icon-180x180.png">
+    <link rel="preconnect" href="https://fonts.bunny.net">
+    <link href="https://fonts.bunny.net/css?family=figtree:400,500,600,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --page-bg: #002347;
+            --surface: #ffffff;
+            --surface-soft: #f1f5f9;
+            --surface-tint: #eff6ff;
+            --text: #0f172a;
+            --muted: #475569;
+            --muted-soft: #64748b;
+            --accent: #8f1d2c;
+            --accent-strong: #173047;
+            --accent-soft: #f8e3e7;
+            --accent-border: rgba(143, 29, 44, 0.35);
+            --accent-blue: #173047;
+            --accent-blue-soft: #e8f0f7;
+            --border: rgba(15, 23, 42, 0.12);
+            --shadow: 0 22px 55px rgba(15, 23, 42, 0.12);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        
+        .bg-video {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -2;
+            pointer-events: none;
+            opacity: 0.52;
+            filter: saturate(1.05) brightness(1.04);
+        }
+        
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.74), rgba(232, 240, 247, 0.68));
+            z-index: -1;
+            pointer-events: none;
+        }
+        
+        body::after {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background:
+                radial-gradient(circle at 15% 12%, rgba(143, 29, 44, 0.16), transparent 28%),
+                radial-gradient(circle at 85% 20%, rgba(23, 48, 71, 0.14), transparent 26%),
+                linear-gradient(0deg, rgba(23, 48, 71, 0.04) 1px, transparent 1px);
+            background-size: auto, auto, 100% 28px;
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        body {
+            font-family: 'Figtree', 'Share Tech Mono', monospace;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 20px;
+            color: var(--text);
+            background: var(--page-bg);
+            position: relative;
+        }
+        
+        .card {
+            max-width: 1400px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0);
+            backdrop-filter: blur(5px);
+            border-radius: 28px;
+            padding: 40px 32px;
+            box-shadow: var(--shadow), 0 0 0 1px rgba(255, 255, 255, 0.75) inset;
+            border: 1px solid var(--border);
+            transition: all 0.2s;
+            position: relative;
+            z-index: 2;
+            animation: fadeIn 0.6s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .brand-logo {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 12px;
+        }
+        
+        .brand-logo img {
+            width: min(360px, 82vw);
+            height: auto;
+            object-fit: contain;
+            filter: drop-shadow(0 12px 22px rgba(23, 48, 71, 0.24));
+            border-radius: 12px;
+        }
+        
+        .brand-name {
+            font-family: 'Share Tech Mono', monospace;
+            font-size: 52px;
+            font-weight: 700;
+            text-align: center;
+            color: var(--accent-strong);
+            text-shadow: 0 1px 0 rgba(255, 255, 255, 0.8);
+            letter-spacing: 2px;
+            margin-top: 8px;
+        }
+        
+        h1 {
+            font-size: 28px;
+            font-weight: 600;
+            text-align: center;
+            color: var(--accent);
+            margin: 8px 0 6px;
+            letter-spacing: 1px;
+        }
+        
+        .tagline {
+            text-align: center;
+            font-family: 'Share Tech Mono', monospace;
+            font-size: 16px;
+            color: var(--muted);
+            border-bottom: 1px solid var(--accent-border);
+            display: inline-block;
+            margin: 0 auto 30px;
+            padding-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+        
+        .lang-switcher {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            width: fit-content;
+            margin: 10px auto 20px;
+            z-index: 10;
+        }
+        
+        .lang-toggle {
+            background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+            border: 1px solid rgba(255, 255, 255, 0.78);
+            color: #ffffff;
+            padding: 10px 18px;
+            border-radius: 999px;
+            font-family: 'Share Tech Mono', monospace;
+            font-weight: 700;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: 0.2s;
+            box-shadow: 0 12px 24px rgba(143, 29, 44, 0.22);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 230px;
+            justify-content: space-between;
+        }
+        
+        .lang-toggle:hover,
+        .lang-switcher.open .lang-toggle {
+            transform: translateY(-1px);
+            box-shadow: 0 16px 28px rgba(23, 48, 71, 0.24);
+        }
+        
+        .current-language {
+            background: rgba(255, 255, 255, 0.18);
+            border: 1px solid rgba(255, 255, 255, 0.24);
+            border-radius: 999px;
+            padding: 4px 10px;
+            font-size: 0.8rem;
+            white-space: nowrap;
+        }
+        
+        .switcher-chevron {
+            transition: transform 0.2s;
+            font-size: 0.8rem;
+        }
+        
+        .lang-switcher.open .switcher-chevron {
+            transform: rotate(180deg);
+        }
+        
+        .lang-menu {
+            position: absolute;
+            top: calc(100% + 10px);
+            left: 50%;
+            width: min(270px, 82vw);
+            transform: translateX(-50%) translateY(-8px);
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 8px;
+            box-shadow: 0 18px 38px rgba(15, 23, 42, 0.16);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s, transform 0.2s;
+        }
+        
+        .lang-switcher.open .lang-menu {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateX(-50%) translateY(0);
+        }
+        
+        .lang-option {
+            width: 100%;
+            background: transparent;
+            border: 0;
+            color: var(--accent-strong);
+            padding: 10px 12px;
+            border-radius: 12px;
+            font-family: 'Share Tech Mono', monospace;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+            text-align: left;
+            transition: 0.2s;
+        }
+        
+        .lang-option:hover,
+        .lang-option.active {
+            background: var(--accent-soft);
+            color: var(--accent);
+        }
+        
+        .tab-bar {
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+            margin: 20px 0 32px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 12px;
+            flex-wrap: wrap;
+        }
+        
+        .tab-btn {
+            background: rgba(255, 255, 255, 0.86);
+            border: 1px solid var(--border);
+            font-family: 'Share Tech Mono', monospace;
+            font-weight: 600;
+            font-size: 1.1rem;
+            padding: 10px 28px;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--accent-strong);
+            box-shadow: 0 8px 18px rgba(15, 23, 42, 0.06);
+        }
+        
+        .tab-btn i {
+            font-size: 1.2rem;
+        }
+        
+        .tab-btn.active {
+            background: var(--accent);
+            color: #ffffff;
+            box-shadow: 0 10px 22px rgba(143, 29, 44, 0.22);
+            text-shadow: none;
+            border-color: var(--accent);
+        }
+        
+        .tab-btn:hover:not(.active) {
+            background: var(--accent-soft);
+            color: var(--accent-strong);
+            border-color: var(--accent-border);
+        }
+        
+        .tab-pane {
+            display: none;
+            animation: fadePane 0.3s ease;
+        }
+        
+        .tab-pane.active-pane {
+            display: block;
+        }
+        
+        @keyframes fadePane {
+            from {
+                opacity: 0;
+                transform: translateY(5px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .grid-2col {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            gap: 28px;
+            margin: 30px 0;
+        }
+        
+        .info-card, .pricing-box {
+            background: rgba(255, 255, 255, 0.82);
+            backdrop-filter: blur(8px);
+            border-radius: 24px;
+            padding: 28px;
+            border: 1px solid var(--border);
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+            transition: 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .info-card:hover, .pricing-box:hover {
+            border-color: var(--accent-border);
+            box-shadow: 0 18px 34px rgba(143, 29, 44, 0.14);
+            transform: translateY(-2px);
+        }
+        
+        .hardware-full-card {
+            grid-column: 1 / -1;
+            width: 100%;
+        }
+        
+        .hardware-full-card .inline-image {
+            width: 100%;
+            max-height: 420px;
+            object-fit: cover;
+        }
+        
+        .info-card h3, .pricing-box h3 {
+            font-size: 1.6rem;
+            color: var(--accent-strong);
+            margin-bottom: 18px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .list-styled {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .list-styled li {
+            margin: 14px 0;
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+            font-size: 0.95rem;
+            color: var(--text);
+        }
+        
+        .list-styled li i {
+            color: var(--accent);
+            margin-top: 3px;
+            min-width: 22px;
+        }
+        
+        .section-title {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--accent-strong);
+            margin: 40px 0 20px 0;
+            border-left: 5px solid var(--accent);
+            padding-left: 20px;
+            font-family: 'Share Tech Mono', monospace;
+        }
+        
+        .stat-badge {
+            background: rgba(232, 240, 247, 0.78);
+            backdrop-filter: blur(8px);
+            border: 1px solid var(--accent-border);
+            padding: 14px 20px;
+            border-radius: 48px;
+            text-align: center;
+            margin: 20px 0;
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--accent-strong);
+        }
+        
+        .pricing-box {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.84), rgba(232, 240, 247, 0.78));
+            text-align: center;
+        }
+        
+        .pricing-box .price {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--accent-strong);
+            margin: 10px 0;
+        }
+        
+        .highlight-text {
+            background: rgba(248, 227, 231, 0.78);
+            border-left: 4px solid var(--accent);
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin: 24px 0;
+            font-weight: 500;
+            color: var(--text);
+            line-height: 1.6;
+        }
+        
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--accent);
+            color: #ffffff;
+            border: 1px solid var(--accent);
+            padding: 12px 32px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: all 0.2s;
+            gap: 12px;
+            cursor: pointer;
+            box-shadow: 0 10px 20px rgba(143, 29, 44, 0.18);
+            font-family: 'Share Tech Mono', monospace;
+        }
+        
+        .button:hover {
+            background: var(--accent-strong);
+            color: #ffffff;
+            box-shadow: 0 14px 28px rgba(143, 29, 44, 0.24);
+            border-color: var(--accent-strong);
+            transform: translateY(-2px);
+        }
+        
+        .footer-note {
+            font-size: 12px;
+            text-align: center;
+            margin-top: 40px;
+            color: var(--muted-soft);
+            border-top: 1px solid var(--border);
+            padding-top: 24px;
+        }
+        
+        .pwa-install-banner {
+            background: var(--accent);
+            color: #ffffff;
+            text-align: center;
+            padding: 12px;
+            border-radius: 60px;
+            margin-top: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            border: 1px solid var(--accent);
+            transition: 0.2s;
+            box-shadow: 0 10px 20px rgba(143, 29, 44, 0.18);
+        }
+        
+        .pwa-install-banner:hover {
+            background: var(--accent-strong);
+            color: #ffffff;
+        }
+        
+        .mesh-demo {
+            background: rgba(255, 255, 255, 0.82);
+            backdrop-filter: blur(8px);
+            border-radius: 24px;
+            padding: 28px;
+            text-align: center;
+            margin: 30px 0;
+            border: 1px solid var(--accent-border);
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+        }
+        
+        .mesh-nodes {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 18px;
+            flex-wrap: wrap;
+            font-size: 32px;
+        }
+        
+        .mesh-nodes i {
+            color: var(--accent);
+            background: var(--accent-soft);
+            padding: 12px;
+            border-radius: 60px;
+        }
+        .map-frame {
+            width: 100%;
+            min-height: 360px;
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            margin: 22px 0 12px;
+            box-shadow: 0 12px 26px rgba(15, 23, 42, 0.10);
+            background: rgba(255, 255, 255, 0.88);
+        }
+        
+        .card-detail-text {
+            margin-top: 20px;
+            color: var(--muted);
+            font-size: 0.9rem;
+            line-height: 1.6;
+            border-top: 1px solid var(--border);
+            padding-top: 18px;
+        }
+        
+        .card-detail-text p {
+            margin-bottom: 12px;
+        }
+        
+        .card-detail-text strong {
+            color: var(--accent-strong);
+        }
+        
+        .inline-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 16px;
+            margin: 15px 0;
+            border: 1px solid var(--border);
+            background: rgba(241, 245, 249, 0.78);
+            display: block;
+        }
+        
+        noscript {
+            display: block;
+            text-align: center;
+            color: #991b1b;
+            background: #fef2f2;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px 0;
+            border: 1px solid #fecaca;
+        }
+        
+
+        .top-action-bar {
+            max-width: 1400px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.84);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border);
+            padding: 10px 16px;
+            border-radius: 999px;
+            margin: 0 0 18px;
+            color: var(--accent-strong);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            flex-wrap: nowrap;
+            box-shadow: var(--shadow), 0 0 0 1px rgba(255, 255, 255, 0.75) inset;
+            font-weight: 800;
+            font-size: 0.92rem;
+            position: relative;
+            z-index: 3;
+            animation: fadeIn 0.6s ease-out;
+            overflow: hidden;
+        }
+
+        .top-action-bar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .top-action-left,
+        .top-action-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: nowrap;
+            min-width: 0;
+        }
+
+        .top-action-left {
+            justify-content: flex-start;
+            flex: 1 1 auto;
+            overflow: hidden;
+        }
+
+        .top-action-right {
+            justify-content: flex-end;
+            margin-left: auto;
+            flex: 0 0 auto;
+        }
+
+        .top-action-item,
+        .top-action-icon {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .top-action-item {
+            min-width: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            background: rgba(255, 255, 255, 0.74);
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            padding: 8px 12px;
+            color: var(--accent-strong);
+            box-shadow: 0 8px 18px rgba(15, 23, 42, 0.06);
+        }
+
+        .top-action-item i {
+            color: var(--accent);
+        }
+
+        .top-action-icon {
+            width: 36px;
+            height: 36px;
+            justify-content: center;
+            border-radius: 50%;
+            background: var(--accent-strong);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.72);
+            box-shadow: 0 8px 18px rgba(15, 23, 42, 0.12);
+            font-size: 0.95rem;
+            flex: 0 0 auto;
+            transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .top-action-icon:hover,
+        .top-action-icon:focus-visible {
+            background: var(--accent);
+            color: #ffffff;
+            transform: translateY(-1px);
+            box-shadow: 0 12px 24px rgba(143, 29, 44, 0.20);
+            outline: none;
+        }
+
+        .top-action-phone {
+            background: var(--accent-strong);
+        }
+
+        .top-action-divider {
+            width: 1px;
+            align-self: stretch;
+            min-height: 24px;
+            background: var(--border);
+            flex: 0 0 auto;
+        }
+
+        .mobile-action-text {
+            display: none;
+        }
+
+        .map-icon-chain {
+            margin: 18px 0 4px;
+        }
+
+        .capability-actions {
+            margin: 36px auto 12px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+            width: min(760px, 100%);
+        }
+
+        .capability-pill {
+            width: 100%;
+            min-height: 66px;
+            border-radius: 999px;
+            padding: 16px 30px;
+            font-family: 'Share Tech Mono', monospace;
+            font-weight: 800;
+            font-size: clamp(1rem, 2.2vw, 1.35rem);
+            letter-spacing: 0.3px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease;
+            border: 2px solid transparent;
+            text-align: center;
+        }
+
+        .capability-pill.primary {
+            background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+            color: #ffffff;
+            box-shadow: 0 22px 42px rgba(143, 29, 44, 0.26), 0 0 0 8px rgba(248, 227, 231, 0.62);
+        }
+
+        .capability-pill.secondary {
+            background: rgba(255, 255, 255, 0.92);
+            color: var(--accent-strong);
+            border-color: var(--accent-border);
+            box-shadow: 0 14px 30px rgba(15, 23, 42, 0.12);
+        }
+
+        .capability-pill:hover,
+        .capability-pill:focus-visible {
+            transform: translateY(-3px);
+            box-shadow: 0 26px 46px rgba(15, 23, 42, 0.22), 0 0 0 8px rgba(232, 240, 247, 0.78);
+            outline: none;
+        }
+
+        .capability-lightbox {
+            position: fixed;
+            inset: 0;
+            z-index: 999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: clamp(14px, 3vw, 34px);
+            background: rgba(15, 23, 42, 0.78);
+            backdrop-filter: blur(12px);
+        }
+
+        .capability-lightbox.open {
+            display: flex;
+            animation: fadePane 0.18s ease;
+        }
+
+        body.lightbox-open {
+            overflow: hidden;
+        }
+
+        .capability-lightbox-panel {
+            position: relative;
+            width: min(96vw, 1500px);
+            max-height: 94vh;
+            background: rgba(255, 255, 255, 0.96);
+            border: 1px solid rgba(255, 255, 255, 0.84);
+            border-radius: 24px;
+            box-shadow: 0 32px 90px rgba(0, 0, 0, 0.35);
+            padding: clamp(10px, 2vw, 18px);
+            overflow: auto;
+        }
+
+        .capability-lightbox-close {
+            position: sticky;
+            top: 0;
+            margin-left: auto;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            border: 1px solid var(--accent-border);
+            background: var(--accent);
+            color: #ffffff;
+            cursor: pointer;
+            box-shadow: 0 12px 24px rgba(15, 23, 42, 0.18);
+            font-size: 1.1rem;
+        }
+
+        .capability-preview-image {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-height: calc(94vh - 92px);
+            object-fit: contain;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+        }
+
+        @media (orientation: portrait), (max-width: 760px) {
+            .capability-lightbox-panel {
+                width: min(96vw, 760px);
+            }
+        }
+
+        @media (max-width: 760px) {
+            body {
+                align-items: flex-start;
+                padding: 12px 10px 18px;
+            }
+            .card {
+                padding: 20px 14px;
+                border-radius: 22px;
+            }
+            .brand-logo img {
+                width: min(260px, 84vw);
+            }
+            .brand-name {
+                font-size: 30px;
+                line-height: 1.05;
+                letter-spacing: 0.8px;
+            }
+            h1 {
+                font-size: 18px;
+                line-height: 1.25;
+            }
+            .tagline {
+                font-size: 12px;
+                margin-bottom: 18px;
+            }
+
+            /* Mobile-first PWA language switcher: intentionally tiny. */
+            .lang-switcher {
+                margin: 4px auto 12px;
+            }
+            .lang-toggle {
+                min-width: 0;
+                width: auto;
+                min-height: 32px;
+                padding: 6px 9px;
+                border-radius: 999px;
+                gap: 6px;
+                font-size: 0.68rem;
+                box-shadow: 0 8px 16px rgba(15, 23, 42, 0.12);
+            }
+            .switcher-title {
+                display: inline-flex;
+                align-items: center;
+                font-size: 0;
+                line-height: 1;
+            }
+            .switcher-title i {
+                font-size: 0.9rem;
+            }
+            .current-language {
+                display: none;
+            }
+            .switcher-chevron {
+                font-size: 0.58rem;
+            }
+            .lang-menu {
+                top: calc(100% + 6px);
+                width: min(210px, 82vw);
+                padding: 6px;
+                border-radius: 14px;
+            }
+            .lang-option {
+                padding: 8px 9px;
+                font-size: 0.76rem;
+                border-radius: 10px;
+            }
+
+            /* Mobile PWA tabs: large enough for thumb use and readable labels. */
+            .tab-bar {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 10px;
+                margin: 14px 0 24px;
+                padding-bottom: 12px;
+                width: 100%;
+            }
+            .tab-btn {
+                width: 100%;
+                min-height: 58px;
+                padding: 12px 9px;
+                border-radius: 20px;
+                font-size: clamp(0.88rem, 3.6vw, 1rem);
+                font-weight: 800;
+                line-height: 1.14;
+                justify-content: center;
+                text-align: center;
+                gap: 7px;
+                box-shadow: 0 10px 22px rgba(15, 23, 42, 0.10);
+            }
+            .tab-btn i {
+                font-size: 1.08rem;
+                flex: 0 0 auto;
+            }
+            .tab-btn.active {
+                box-shadow: 0 14px 28px rgba(143, 29, 44, 0.24);
+            }
+            .grid-2col {
+                grid-template-columns: 1fr;
+            }
+            .section-title {
+                font-size: 22px;
+                margin: 30px 0 16px;
+            }
+            .info-card, .pricing-box {
+                padding: 22px 18px;
+                border-radius: 20px;
+            }
+
+            .top-action-bar {
+                width: 100%;
+                max-width: 100%;
+                min-height: 42px;
+                justify-content: space-between;
+                text-align: left;
+                border-radius: 999px;
+                padding: 6px 8px;
+                gap: 8px;
+                font-size: 0.74rem;
+                margin-bottom: 10px;
+                overflow: hidden;
+            }
+            .top-action-left,
+            .top-action-right {
+                width: auto;
+                gap: 5px;
+                min-width: 0;
+            }
+            .top-action-left {
+                flex: 1 1 auto;
+                justify-content: flex-start;
+                overflow: hidden;
+            }
+            .top-action-right {
+                flex: 0 0 auto;
+                justify-content: flex-end;
+                margin-left: auto;
+            }
+            .top-action-item {
+                padding: 6px 8px;
+                gap: 4px;
+                line-height: 1;
+                max-width: 100%;
+            }
+            .top-action-left .top-action-item:nth-child(2),
+            .desktop-action-text,
+            .top-action-divider {
+                display: none;
+            }
+            .mobile-action-text {
+                display: inline;
+            }
+            .top-action-icon {
+                width: 30px;
+                height: 30px;
+                font-size: 0.78rem;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .brand-name {
+                font-size: 27px;
+            }
+            .tab-bar {
+                gap: 8px;
+            }
+            .tab-btn {
+                min-height: 54px;
+                padding: 10px 6px;
+                font-size: 0.8rem;
+                border-radius: 18px;
+                gap: 5px;
+            }
+            .tab-btn i {
+                font-size: 0.95rem;
+            }
+            .top-action-icon {
+                width: 28px;
+                height: 28px;
+                font-size: 0.72rem;
+            }
+            .lang-toggle {
+                min-height: 30px;
+                padding: 5px 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <video class="bg-video" autoplay loop muted playsinline aria-label="Animated construction background video">
+        <source src="Jpcbg1.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <div class="top-action-bar" aria-label="Joe Pereira Construction quick actions">
+        <div class="top-action-left">
+            <span class="top-action-item"><i class="fas fa-clock"></i> <span class="desktop-action-text">Office Hours: </span>Mon–Fri <span class="desktop-action-text">• Call to Schedule</span></span>
+            <span class="top-action-item"><i class="fas fa-briefcase"></i> Business Days: Monday–Friday</span>
+        </div>
+        <div class="top-action-right">
+            <a class="top-action-icon top-action-phone" href="tel:4017288402" aria-label="Call Joe Pereira Construction at 401-728-8402" title="Call (401) 728-8402"><i class="fas fa-phone"></i></a>
+            <a class="top-action-icon" href="https://www.linkedin.com/company/joe-pereira-construction-inc/" target="_blank" rel="noopener" aria-label="Joe Pereira Construction on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a class="top-action-icon" href="https://www.thebluebook.com/iProView/358145/joe-pereira-construction-inc/general-contractors/" target="_blank" rel="noopener" aria-label="Joe Pereira Construction ProView profile"><i class="fas fa-address-card"></i></a>
+            <a class="top-action-icon" href="mailto:?subject=Project%20Inquiry%20-%20Joe%20Pereira%20Construction" aria-label="Email Joe Pereira Construction"><i class="fas fa-envelope"></i></a>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="brand-logo">
+            <img src="jpc-logo.png" alt="Joe Pereira Construction logo" data-i18n-alt="logoAlt">
+        </div>
+        <div class="brand-name">Joe Pereira Construction</div>
+        <h1 data-i18n="mainTitle">General Contractor in Pawtucket, Rhode Island</h1>
+        
+        <div class="lang-switcher">
+            <button class="lang-toggle" type="button" aria-expanded="false" aria-controls="language-menu">
+                <span class="switcher-title"><i class="fas fa-globe"></i> Switcher</span>
+                <span class="current-language" id="current-language-label">English</span>
+                <i class="fas fa-chevron-down switcher-chevron"></i>
+            </button>
+            <div class="lang-menu" id="language-menu">
+                <button class="lang-option" type="button" data-lang="pt">🇵🇹 Português</button>
+                <button class="lang-option" type="button" data-lang="kea">🇨🇻 Kriolu</button>
+                <button class="lang-option active" type="button" data-lang="en">🇬🇧 English</button>
+                <button class="lang-option" type="button" data-lang="fr">🇫🇷 Français</button>
+            </div>
+        </div>
+
+        <div style="text-align: center;"><span class="tagline" data-i18n-html="tagline"></span></div>
+
+        <noscript>
+            <p><i class="fas fa-exclamation-triangle"></i> JavaScript is required to view the interactive Joe Pereira Construction website. Please enable JavaScript or use a modern browser.</p>
+        </noscript>
+
+        <div class="tab-bar">
+            <button class="tab-btn active" data-tab="pitch-tab" data-i18n-html="tabPitch"></button>
+            <button class="tab-btn" data-tab="tech-tab" data-i18n-html="tabTech"></button>
+        </div>
+
+        <!-- SERVICES TAB - All content directly in cards, images preserved, NO MODALS -->
+        <div id="pitch-tab" class="tab-pane active-pane">
+            <div class="stat-badge" data-i18n-html="offlineBadge"></div>
+            
+            <div class="grid-2col">
+                <div class="info-card">
+                    <h3 data-i18n-html="challengeTitle"></h3>
+                    <ul class="list-styled" data-i18n-html="challengeList"></ul>
+                    <img src="1.png" alt="Commercial construction planning and client needs overview for Joe Pereira Construction." data-i18n-alt="image1Alt" class="inline-image" onerror="this.style.display='none'">
+                    <div class="card-detail-text" data-i18n-html="challengeDesc"></div>
+                </div>
+                <div class="info-card">
+                    <h3 data-i18n-html="solutionTitle"></h3>
+                    <ul class="list-styled" data-i18n-html="solutionList"></ul>
+                    <img src="2.png" alt="Joe Pereira Construction project solution and jobsite coordination overview." data-i18n-alt="image2Alt" class="inline-image" onerror="this.style.display='none'">
+                    <div class="card-detail-text" data-i18n-html="solutionDesc"></div>
+                </div>
+            </div>
+            
+            <div class="section-title" data-i18n="meshLifecycleTitle">🏗️ Project Lifecycle</div>
+            
+            <div class="grid-2col">
+                <div class="info-card">
+                    <h3 data-i18n-html="multihopTitle"></h3>
+                    <p data-i18n="multihopDesc">Clear scopes, dependable scheduling, and coordinated crews keep each job moving from walkthrough to closeout.</p>
+                    <img src="3.png" alt="Project planning, estimating, and coordination workflow." data-i18n-alt="image3Alt" class="inline-image" onerror="this.style.display='none'">
+                    <div class="card-detail-text" data-i18n-html="multihopDescFull"></div>
+                </div>
+                <div class="info-card">
+                    <h3 data-i18n-html="offlineAITitle"></h3>
+                    <p data-i18n="offlineAIDesc">Commercial carpentry, drywall, and finish work handled with attention to structure, schedule, and site conditions.</p>
+                    <img src="4.png" alt="Commercial carpentry and drywall finish work detail." data-i18n-alt="image4Alt" class="inline-image" onerror="this.style.display='none'">
+                    <div class="card-detail-text" data-i18n-html="offlineAIDescFull"></div>
+                </div>
+                <div class="info-card">
+                    <h3 data-i18n-html="smartSyncTitle"></h3>
+                    <p data-i18n="smartSyncDesc">Clients receive direct communication, jobsite updates, and a clean handoff as work progresses.</p>
+                    <img src="5.png" alt="Jobsite scheduling, communication, and progress coordination process." data-i18n-alt="image5Alt" class="inline-image" onerror="this.style.display='none'">
+                    <div class="card-detail-text" data-i18n-html="smartSyncDescFull"></div>
+                </div>
+                <div class="info-card hardware-full-card">
+                    <h3 data-i18n-html="hardwareTitle"></h3>
+                    <p data-i18n="hardwareDesc">Light-gauge framing, hardware coordination, and project-specific reinforcements for commercial buildouts.</p>
+                    <img src="6.png" alt="Light-gauge framing, structural hardware, and commercial reinforcement support." data-i18n-alt="image6Alt" class="inline-image" onerror="this.style.display='none'">
+                    <div class="card-detail-text" data-i18n-html="hardwareDescFull"></div>
+                </div>
+            </div>
+            
+            <div class="highlight-text" data-i18n-html="impactHighlight"></div>
+            
+            <!-- Embedded map and service area - no popup -->
+            <div class="mesh-demo">
+                <div class="stat-badge"><i class="fas fa-sync-alt"></i> <span data-i18n="multiHopPropagation">Map & Service Area</span></div>
+                <p style="margin-top: 20px; font-size: 1rem;" data-i18n-html="meshModalDesc"></p>
+                <iframe class="map-frame" title="Map to Joe Pereira Construction at 296 Beverage Hill Ave, Pawtucket, RI 02861-4481" loading="lazy" src="https://www.google.com/maps?q=296%20Beverage%20Hill%20Ave%2C%20Pawtucket%2C%20RI%2002861-4481&amp;output=embed"></iframe>
+                <div class="mesh-nodes map-icon-chain" aria-label="Map to construction project contact workflow">
+                    <i class="fas fa-map-marker-alt"></i> 
+                    <i class="fas fa-arrow-right"></i> 
+                    <i class="fas fa-hard-hat"></i> 
+                    <i class="fas fa-arrow-right"></i> 
+                    <i class="fas fa-building"></i> 
+                    <i class="fas fa-arrow-right"></i> 
+                    <i class="fas fa-phone"></i>
+                </div>
+                <p style="color:#8f1d2c; margin-top: 15px; font-weight: 600;" data-i18n="rangeInfo">296 Beverage Hill Ave, Pawtucket, RI 02861-4481</p>
+                <div class="footer-note" style="margin-top: 15px; border-top: none; padding-top: 0;" data-i18n="meshFooter">Call (401) 728-8402 to discuss your project.</div>
+            </div>
+        </div>
+
+        <!-- PROJECT APPROACH TAB - All content directly in cards, images preserved, NO MODALS -->
+        <div id="tech-tab" class="tab-pane">
+            <div class="stat-badge" data-i18n-html="scalableBadge"></div>
+            
+            <div class="section-title" data-i18n="coreArchitectureTitle">📋 Capabilities</div>
+            
+            <div class="grid-2col">
+                <div class="info-card">
+                    <h3 data-i18n-html="p2pEngineTitle"></h3>
+                    <ul class="list-styled" data-i18n-html="p2pEngineList"></ul>
+                    <img src="7.png" alt="Construction project management and field coordination system." data-i18n-alt="image7Alt" class="inline-image" onerror="this.style.display='none'">
+                    <div class="card-detail-text" data-i18n-html="p2pEngineDesc"></div>
+                </div>
+                <div class="info-card">
+                    <h3 data-i18n-html="aiTranslationTitle"></h3>
+                    <ul class="list-styled" data-i18n-html="aiTranslationList"></ul>
+                    <img src="8.png" alt="Craftsmanship detail for interior buildout, drywall, and carpentry services." data-i18n-alt="image8Alt" class="inline-image" onerror="this.style.display='none'">
+                    <div class="card-detail-text" data-i18n-html="aiTranslationDesc"></div>
+                </div>
+            </div>
+            
+            <div class="section-title" data-i18n="investmentPhasesTitle">💼 Project Types</div>
+            
+            <div class="grid-2col">
+                <div class="pricing-box">
+                    <div class="price" data-i18n="tier1Price">Commercial</div>
+                    <p data-i18n-html="tier1Desc"></p>
+                    <img src="9.png" alt="Commercial renovation and tenant improvement project type." data-i18n-alt="image9Alt" class="inline-image" onerror="this.style.display='none'">
+                    <div class="card-detail-text" data-i18n-html="tier1DescFull"></div>
+                </div>
+                <div class="pricing-box">
+                    <div class="price" data-i18n="tier2Price">Carpentry</div>
+                    <p data-i18n-html="tier2Desc"></p>
+                    <img src="10.png" alt="Carpentry, millwork, and framing project type." data-i18n-alt="image10Alt" class="inline-image" onerror="this.style.display='none'">
+                    <div class="card-detail-text" data-i18n-html="tier2DescFull"></div>
+                </div>
+                <div class="pricing-box">
+                    <div class="price" data-i18n="tier3Price">Drywall & Framing</div>
+                    <p data-i18n-html="tier3Desc"></p>
+                    <img src="11.png" alt="Drywall, partitions, and light-gauge framing project type." data-i18n-alt="image11Alt" class="inline-image" onerror="this.style.display='none'">
+                    <div class="card-detail-text" data-i18n-html="tier3DescFull"></div>
+                </div>
+            </div>
+            
+            <div class="section-title" data-i18n="roadmapTitle">📅 Build Process</div>
+            
+            <div class="grid-2col">
+                <div class="info-card">
+                    <h3 data-i18n-html="phase1Title"></h3>
+                    <ul class="list-styled" data-i18n-html="phase1List"></ul>
+                    <img src="12.png" alt="Walkthrough, estimating, and project scope phase." data-i18n-alt="image12Alt" class="inline-image" onerror="this.style.display='none'">
+                    <div class="card-detail-text" data-i18n-html="phase1Desc"></div>
+                </div>
+                <div class="info-card">
+                    <h3 data-i18n-html="phase2Title"></h3>
+                    <ul class="list-styled" data-i18n-html="phase2List"></ul>
+                    <img src="13.png" alt="Buildout, coordination, and field execution phase." data-i18n-alt="image13Alt" class="inline-image" onerror="this.style.display='none'">
+                    <div class="card-detail-text" data-i18n-html="phase2Desc"></div>
+                </div>
+                <div class="info-card">
+                    <h3 data-i18n-html="phase3Title"></h3>
+                    <ul class="list-styled" data-i18n-html="phase3List"></ul>
+                    <img src="14.png" alt="Final walkthrough, punch list, and project closeout phase." data-i18n-alt="image14Alt" class="inline-image" onerror="this.style.display='none'">
+                    <div class="card-detail-text" data-i18n-html="phase3Desc"></div>
+                </div>
+            </div>
+            
+            <div class="highlight-text" data-i18n-html="hardwareNote"></div>
+
+            <div class="capability-actions" aria-label="Capability statement actions">
+                <button class="capability-pill primary" id="openCapabilityLightbox" type="button">
+                    <i class="fas fa-images"></i>
+                    <span>View Capability Statement</span>
+                </button>
+                <a class="capability-pill secondary" href="Joe_Pereira_Construction_Capability_Statement.pdf" download>
+                    <i class="fas fa-file-arrow-down"></i>
+                    <span>Download PDF Version</span>
+                </a>
+            </div>
+        </div>
+
+        <div id="pwaInstallBanner" class="pwa-install-banner" style="display: none;" data-i18n-html="installPWA"></div>
+        <div class="footer-note" data-i18n-html="footerNote"></div>
+    </div>
+
+
+    <div class="capability-lightbox" id="capabilityLightbox" role="dialog" aria-modal="true" aria-label="Capability statement image preview" aria-hidden="true">
+        <div class="capability-lightbox-panel" role="document">
+            <button class="capability-lightbox-close" id="closeCapabilityLightbox" type="button" aria-label="Close capability statement preview">
+                <i class="fas fa-xmark"></i>
+            </button>
+            <img id="capabilityLightboxImage" class="capability-preview-image" src="Joe_Pereira_Construction_Capability_Statement.png" alt="Joe Pereira Construction capability statement preview">
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            // Complete translation dictionaries - all content preserved
+            const translations = {
+                "pt": {
+                                "logoAlt": "Logótipo da Joe Pereira Construction",
+                                "mainTitle": "Empreiteiro Geral em Pawtucket, Rhode Island",
+                                "tagline": "<i class=\"fas fa-building\"></i> Construindo Qualidade • Construindo Confiança • Construindo Futuros",
+                                "tabPitch": "<i class=\"fas fa-chalkboard-user\"></i> Serviços e Pontos Fortes",
+                                "tabTech": "<i class=\"fas fa-clipboard-check\"></i> Método de Obra e Credenciais",
+                                "offlineBadge": "<i class=\"fas fa-location-dot\"></i> Pawtucket, RI • Construção comercial • Carpintaria • Drywall • Estrutura light-gauge",
+                                "challengeTitle": "<i class=\"fas fa-bullseye\"></i> O Que os Clientes Precisam",
+                                "challengeList": "<li><i class=\"fas fa-calendar-check\"></i> Escopos claros, prazos confiáveis e equipes que respeitam obras em funcionamento.</li><li><i class=\"fas fa-ruler-combined\"></i> Carpintaria, drywall, estrutura e acabamentos precisos e duráveis.</li><li><i class=\"fas fa-handshake\"></i> Um empreiteiro local que comunica diretamente e mantém a obra em andamento.</li>",
+                                "solutionTitle": "<i class=\"fas fa-helmet-safety\"></i> Como a Joe Pereira Construction Trabalha",
+                                "solutionList": "<li><i class=\"fas fa-clipboard-list\"></i> Começamos com visita técnica, escopo prático e plano específico para o local.</li><li><i class=\"fas fa-hammer\"></i> As equipes atuam em construção comercial, carpintaria, drywall e estrutura light-gauge.</li><li><i class=\"fas fa-comments\"></i> Proprietários e contatos do projeto recebem atualizações diretas do orçamento ao fechamento.</li><li><i class=\"fas fa-shield-alt\"></i> A obra é organizada com foco em segurança, durabilidade, execução limpa e confiança.</li>",
+                                "meshLifecycleTitle": "🏗️ Ciclo de Vida do Projeto",
+                                "multihopTitle": "<i class=\"fas fa-clipboard-list\"></i> Visita e Escopo",
+                                "multihopDesc": "Escopos claros, prazos confiáveis e equipes coordenadas mantêm cada obra em movimento da visita ao fechamento.",
+                                "offlineAITitle": "<i class=\"fas fa-hammer\"></i> Carpintaria, Drywall e Buildout",
+                                "offlineAIDesc": "Carpintaria comercial, drywall e acabamentos executados com atenção à estrutura, ao prazo e às condições do local.",
+                                "smartSyncTitle": "<i class=\"fas fa-comments\"></i> Comunicação e Cronograma",
+                                "smartSyncDesc": "Os clientes recebem comunicação direta, atualizações da obra e uma entrega limpa conforme o trabalho avança.",
+                                "hardwareTitle": "<i class=\"fas fa-screwdriver-wrench\"></i> Estrutura e Suporte de Ferragens",
+                                "hardwareDesc": "Estrutura light-gauge, coordenação de ferragens e reforços específicos para buildouts comerciais.",
+                                "impactHighlight": "<i class=\"fas fa-check-circle\"></i> <strong>Vantagem local:</strong> A Joe Pereira Construction, Inc. está baseada em Pawtucket e traz décadas de experiência para espaços comerciais, renovações, interiores e suporte estrutural.",
+                                "scalableBadge": "<i class=\"fas fa-chart-line\"></i> Empreiteiro local estabelecido • Empresa iniciada em 1996 • Endereço em Pawtucket e telefone direto",
+                                "coreArchitectureTitle": "📋 Capacidades",
+                                "p2pEngineTitle": "<i class=\"fas fa-layer-group\"></i> Gestão de Projeto",
+                                "p2pEngineList": "<li><i class=\"fas fa-file-signature\"></i> Revisão de escopo, alinhamento de orçamento e sequência prática</li><li><i class=\"fas fa-people-carry-box\"></i> Coordenação com proprietários, gestores de imóveis e outras equipes</li><li><i class=\"fas fa-broom\"></i> Práticas de obra limpas e organizadas do início ao fim</li>",
+                                "aiTranslationTitle": "<i class=\"fas fa-toolbox\"></i> Execução e Acabamento",
+                                "aiTranslationList": "<li><i class=\"fas fa-hammer\"></i> Carpintaria e apoio a buildouts interiores</li><li><i class=\"fas fa-border-all\"></i> Drywall, divisórias, reparos e coordenação de acabamento</li><li><i class=\"fas fa-building-columns\"></i> Empreitada geral e estrutura light-gauge para necessidades comerciais</li>",
+                                "investmentPhasesTitle": "💼 Tipos de Projeto",
+                                "tier1Price": "Comercial",
+                                "tier1Desc": "<strong>Empreitada Geral</strong><br>Coordenação de construção comercial para proprietários, gestores de imóveis e espaços de inquilinos em Rhode Island e região.",
+                                "tier2Price": "Carpintaria",
+                                "tier2Desc": "<strong>Carpintaria e Buildout</strong><br>Carpintaria interior, apoio de estrutura, reparos e detalhes para que o espaço funcione e pareça finalizado.",
+                                "tier3Price": "Drywall e Estrutura",
+                                "tier3Desc": "<strong>Drywall + Light-Gauge Framing</strong><br>Divisórias, sistemas de parede, drywall e suporte estrutural para reformas e melhorias comerciais.",
+                                "roadmapTitle": "📅 Processo de Construção",
+                                "phase1Title": "<i class=\"fas fa-magnifying-glass\"></i> Etapa 1 – Visita",
+                                "phase1List": "<li>Rever o local, objetivos, cronograma e restrições</li><li>Confirmar endereço, acesso e prioridades do projeto</li><li>Preparar o escopo antes do início da obra</li>",
+                                "phase2Title": "<i class=\"fas fa-person-digging\"></i> Etapa 2 – Execução",
+                                "phase2List": "<li>Coordenar mão de obra, materiais e sequência das equipes</li><li>Concluir carpintaria, drywall, estrutura ou tarefas de empreitada geral</li><li>Manter comunicação direta durante toda a obra</li>",
+                                "phase3Title": "<i class=\"fas fa-flag-checkered\"></i> Etapa 3 – Fechamento",
+                                "phase3List": "<li>Rever o trabalho finalizado com o contato do projeto</li><li>Resolver itens de punch list rapidamente</li><li>Deixar o espaço limpo e pronto para uso</li>",
+                                "hardwareNote": "<i class=\"fas fa-map-location-dot\"></i> Visite ou veja no mapa: 296 Beverage Hill Ave, Pawtucket, RI 02861-4481. Para projetos, ligue (401) 728-8402.",
+                                "installPWA": "<i class=\"fas fa-download\"></i> Salvar página de contato da Joe Pereira Construction",
+                                "footerNote": "<i class=\"fas fa-location-dot\"></i> Joe Pereira Construction, Inc. | 296 Beverage Hill Ave, Pawtucket, RI 02861-4481 | (401) 728-8402",
+                                "multiHopPropagation": "Mapa e Área de Serviço",
+                                "meshModalDesc": "<strong>Joe Pereira Construction, Inc.</strong><br>296 Beverage Hill Ave, Pawtucket, RI 02861-4481<br>Atendendo necessidades de construção comercial, carpintaria, drywall e estrutura light-gauge a partir de Rhode Island.",
+                                "rangeInfo": "296 Beverage Hill Ave, Pawtucket, RI 02861-4481",
+                                "meshFooter": "Ligue (401) 728-8402 para falar sobre seu projeto.",
+                                "challengeDesc": "<p><strong>Desafio do cliente:</strong> Clientes de construção precisam de mais do que mão de obra — precisam de um empreiteiro que entenda o espaço, coordene detalhes e mantenha o trabalho avançando sem surpresas. Interiores comerciais, reparos, drywall, carpintaria e estrutura exigem planejamento claro antes da chegada do primeiro material.</p>",
+                                "solutionDesc": "<p><strong>Nossa abordagem:</strong> A Joe Pereira Construction, Inc. aplica uma abordagem local, prática e direta. A empresa aparece em perfis públicos de construção para empreitada geral, construção comercial, carpintaria, drywall e light-gauge framing. Cada projeto é organizado em torno de escopo claro, coordenação de obra, comunicação confiável e resultado final de confiança.</p>",
+                                "multihopDescFull": "<p><strong>Visita e escopo:</strong> Um bom trabalho começa com entendimento claro do local. Revemos condições do espaço, acesso, cronograma, materiais e o resultado esperado. Esse planejamento reduz alterações, atrasos e confusão evitável.</p>",
+                                "offlineAIDescFull": "<p><strong>Carpintaria e drywall:</strong> A empresa apoia buildouts interiores, reparos comerciais, sistemas de parede, divisórias, drywall, carpintaria e detalhes de acabamento. O trabalho valoriza medidas corretas, alinhamento, durabilidade e uso real do espaço.</p>",
+                                "smartSyncDescFull": "<p><strong>Comunicação:</strong> O contato do projeto deve saber o que está acontecendo e quando. Do orçamento ao fechamento, a comunicação é direta: o que está sendo feito, o que vem a seguir e quais condições podem afetar prazo ou escopo.</p>",
+                                "hardwareDescFull": "<p><strong>Estrutura e suporte:</strong> Para projetos que exigem estrutura, ferragens, reforço ou sistemas light-gauge, o trabalho é planejado conforme a estrutura e o uso do espaço. Isso ajuda reformas comerciais, melhorias de inquilinos e reparos a ficarem limpos e seguros.</p>",
+                                "p2pEngineDesc": "<p><strong>Gestão de projeto:</strong> O processo foca controle de escopo, coordenação de equipes, cronograma realista e organização do canteiro. Isso inclui documentar o trabalho, planejar materiais, sequenciar tarefas e responder quando condições de campo mudam.</p>",
+                                "aiTranslationDesc": "<p><strong>Execução:</strong> A Joe Pereira Construction foca nos detalhes que fazem um buildout durar: estrutura alinhada, transições limpas de drywall, carpintaria sólida e acabamento adequado ao espaço. O objetivo é trabalho que funcione bem, tenha boa aparência e apoie o próximo passo do cliente.</p>",
+                                "tier1DescFull": "<p><strong>Empreitada geral:</strong> Projetos comerciais costumam ter várias partes em movimento. A Joe Pereira Construction ajuda a organizar o trabalho, comunicar com os contatos do projeto e manter o buildout alinhado ao escopo e às condições do local.</p>",
+                                "tier2DescFull": "<p><strong>Carpintaria e buildout:</strong> De melhorias interiores a reparos e detalhes finais, a carpintaria é conduzida com mentalidade prática para espaços ocupados, ativos ou com prazo sensível.</p>",
+                                "tier3DescFull": "<p><strong>Drywall e estrutura:</strong> As listagens públicas da empresa incluem drywall, carpintaria e light-gauge framing. Esses serviços apoiam reformas comerciais, alterações de divisórias, sistemas de parede e melhorias de espaços.</p>",
+                                "phase1Desc": "<p><strong>Visita:</strong> O primeiro passo é entender o espaço, os objetivos do cliente, limites de acesso, expectativas de prazo e escopo necessário. Um início claro facilita orçamento, planejamento e execução.</p>",
+                                "phase2Desc": "<p><strong>Execução:</strong> Com o escopo definido, as equipes coordenam mão de obra, materiais e progresso diário. Carpintaria, drywall, estrutura e construção geral são executados com atenção à segurança, organização e comunicação.</p>",
+                                "phase3Desc": "<p><strong>Fechamento:</strong> O trabalho final é revisto, itens de punch list são resolvidos e o espaço é entregue pronto para o cliente. O fechamento protege a qualidade do trabalho e garante uma entrega limpa.</p>",
+                                "image1Alt": "Visão geral de planejamento e necessidades do cliente para construção comercial.",
+                                "image2Alt": "Visão geral da solução de projeto e coordenação de obra da Joe Pereira Construction.",
+                                "image3Alt": "Fluxo de planejamento, orçamento e coordenação do projeto.",
+                                "image4Alt": "Detalhe de carpintaria comercial e acabamento em drywall.",
+                                "image5Alt": "Processo de cronograma, comunicação e coordenação da obra.",
+                                "image6Alt": "Suporte de light-gauge framing, ferragens estruturais e reforço comercial.",
+                                "image7Alt": "Sistema de gestão de projeto e coordenação em campo.",
+                                "image8Alt": "Detalhe de execução para buildout interior, drywall e carpintaria.",
+                                "image9Alt": "Tipo de projeto de reforma comercial e melhoria de inquilino.",
+                                "image10Alt": "Tipo de projeto de carpintaria, marcenaria e estrutura.",
+                                "image11Alt": "Tipo de projeto de drywall, divisórias e light-gauge framing.",
+                                "image12Alt": "Fase de visita, orçamento e definição de escopo.",
+                                "image13Alt": "Fase de buildout, coordenação e execução em campo.",
+                                "image14Alt": "Fase de vistoria final, punch list e fechamento do projeto."
+                },
+                "en": {
+                                "logoAlt": "Joe Pereira Construction logo",
+                                "mainTitle": "General Contractor in Pawtucket, Rhode Island",
+                                "tagline": "<i class=\"fas fa-building\"></i> Building Quality • Building Trust • Building Futures",
+                                "tabPitch": "<i class=\"fas fa-chalkboard-user\"></i> Services & Strengths",
+                                "tabTech": "<i class=\"fas fa-clipboard-check\"></i> Project Approach & Credentials",
+                                "offlineBadge": "<i class=\"fas fa-location-dot\"></i> Pawtucket, RI • Commercial construction • Carpentry • Drywall • Light-gauge framing",
+                                "challengeTitle": "<i class=\"fas fa-bullseye\"></i> What Clients Need",
+                                "challengeList": "<li><i class=\"fas fa-calendar-check\"></i> Clear scopes, dependable schedules, and crews that respect active job sites.</li><li><i class=\"fas fa-ruler-combined\"></i> Precise carpentry, drywall, framing, and finish work that holds up after handoff.</li><li><i class=\"fas fa-handshake\"></i> A local contractor who communicates directly and keeps the project moving.</li>",
+                                "solutionTitle": "<i class=\"fas fa-helmet-safety\"></i> How Joe Pereira Construction Builds",
+                                "solutionList": "<li><i class=\"fas fa-clipboard-list\"></i> We start with a practical walkthrough, project scope, and site-specific plan.</li><li><i class=\"fas fa-hammer\"></i> Field crews focus on commercial construction, carpentry, drywall, and light-gauge framing.</li><li><i class=\"fas fa-comments\"></i> Owners and project contacts get direct updates from estimate through closeout.</li><li><i class=\"fas fa-shield-alt\"></i> Work is organized around safety, durability, clean execution, and long-term trust.</li>",
+                                "meshLifecycleTitle": "🏗️ Project Lifecycle",
+                                "multihopTitle": "<i class=\"fas fa-clipboard-list\"></i> Walkthrough & Scope",
+                                "multihopDesc": "Clear scopes, dependable scheduling, and coordinated crews keep each job moving from walkthrough to closeout.",
+                                "offlineAITitle": "<i class=\"fas fa-hammer\"></i> Carpentry, Drywall & Buildout",
+                                "offlineAIDesc": "Commercial carpentry, drywall, and finish work handled with attention to structure, schedule, and site conditions.",
+                                "smartSyncTitle": "<i class=\"fas fa-comments\"></i> Communication & Scheduling",
+                                "smartSyncDesc": "Clients receive direct communication, jobsite updates, and a clean handoff as work progresses.",
+                                "hardwareTitle": "<i class=\"fas fa-screwdriver-wrench\"></i> Framing & Hardware Support",
+                                "hardwareDesc": "Light-gauge framing, hardware coordination, and project-specific reinforcements for commercial buildouts.",
+                                "impactHighlight": "<i class=\"fas fa-check-circle\"></i> <strong>Local advantage:</strong> Joe Pereira Construction, Inc. is based in Pawtucket and brings decades of construction experience to commercial spaces, renovations, interiors, and structural support work.",
+                                "scalableBadge": "<i class=\"fas fa-chart-line\"></i> Established local contractor • Business started in 1996 • Pawtucket address and direct phone contact",
+                                "coreArchitectureTitle": "📋 Capabilities",
+                                "p2pEngineTitle": "<i class=\"fas fa-layer-group\"></i> Project Management",
+                                "p2pEngineList": "<li><i class=\"fas fa-file-signature\"></i> Scope review, estimate alignment, and practical sequencing</li><li><i class=\"fas fa-people-carry-box\"></i> Coordination with owners, property managers, and other trades</li><li><i class=\"fas fa-broom\"></i> Clean, organized jobsite practices from start to finish</li>",
+                                "aiTranslationTitle": "<i class=\"fas fa-toolbox\"></i> Field Craft & Finish",
+                                "aiTranslationList": "<li><i class=\"fas fa-hammer\"></i> Carpentry and interior buildout support</li><li><i class=\"fas fa-border-all\"></i> Drywall, partitions, repairs, and finish coordination</li><li><i class=\"fas fa-building-columns\"></i> General contracting and light-gauge framing for commercial needs</li>",
+                                "investmentPhasesTitle": "💼 Project Types",
+                                "tier1Price": "Commercial",
+                                "tier1Desc": "<strong>General Contracting</strong><br>Commercial construction coordination for owners, property managers, and tenant spaces in Rhode Island and the surrounding region.",
+                                "tier2Price": "Carpentry",
+                                "tier2Desc": "<strong>Carpentry & Buildout</strong><br>Interior carpentry, framing support, repairs, and detailed work that helps a space function and look finished.",
+                                "tier3Price": "Drywall & Framing",
+                                "tier3Desc": "<strong>Drywall + Light-Gauge Framing</strong><br>Partitions, wall systems, drywall work, and framing support for commercial renovations and improvements.",
+                                "roadmapTitle": "📅 Build Process",
+                                "phase1Title": "<i class=\"fas fa-magnifying-glass\"></i> Step 1 – Walkthrough",
+                                "phase1List": "<li>Review the site, goals, schedule, and constraints</li><li>Confirm address, access, and project priorities</li><li>Prepare the scope before work begins</li>",
+                                "phase2Title": "<i class=\"fas fa-person-digging\"></i> Step 2 – Buildout",
+                                "phase2List": "<li>Coordinate labor, materials, and trade sequencing</li><li>Complete carpentry, drywall, framing, or general contracting tasks</li><li>Keep communication direct throughout the job</li>",
+                                "phase3Title": "<i class=\"fas fa-flag-checkered\"></i> Step 3 – Closeout",
+                                "phase3List": "<li>Review finished work with the project contact</li><li>Address punch-list items quickly</li><li>Leave the space clean and ready for use</li>",
+                                "hardwareNote": "<i class=\"fas fa-map-location-dot\"></i> Visit or map the business at 296 Beverage Hill Ave, Pawtucket, RI 02861-4481. For project inquiries, call (401) 728-8402.",
+                                "installPWA": "<i class=\"fas fa-download\"></i> Save Joe Pereira Construction contact page",
+                                "footerNote": "<i class=\"fas fa-location-dot\"></i> Joe Pereira Construction, Inc. | 296 Beverage Hill Ave, Pawtucket, RI 02861-4481 | (401) 728-8402",
+                                "multiHopPropagation": "Map & Service Area",
+                                "meshModalDesc": "<strong>Joe Pereira Construction, Inc.</strong><br>296 Beverage Hill Ave, Pawtucket, RI 02861-4481<br>Serving commercial construction, carpentry, drywall, and light-gauge framing needs from a Rhode Island base.",
+                                "rangeInfo": "296 Beverage Hill Ave, Pawtucket, RI 02861-4481",
+                                "meshFooter": "Call (401) 728-8402 to discuss your project.",
+                                "challengeDesc": "<p><strong>Client challenge:</strong> Construction clients need more than labor — they need a contractor who understands the space, coordinates the details, and keeps work moving without surprises. Commercial interiors, repairs, drywall, carpentry, and framing all require clear planning before the first material arrives on site.</p>",
+                                "solutionDesc": "<p><strong>Our approach:</strong> Joe Pereira Construction, Inc. brings a practical, local, hands-on approach to construction work. The team is listed in public construction profiles for general contracting, commercial construction, carpentry contractors, drywall, and light-gauge framing. Every project is organized around a clear scope, jobsite coordination, dependable communication, and a finished result clients can trust.</p>",
+                                "multihopDescFull": "<p><strong>Walkthrough and scope:</strong> Good work begins with a clear understanding of the site. We review the condition of the space, access requirements, timing, materials, and the result the client expects. That early planning helps reduce change orders, delays, and avoidable confusion once work begins.</p>",
+                                "offlineAIDescFull": "<p><strong>Carpentry and drywall:</strong> The company supports interior buildouts, commercial repairs, wall systems, partitions, drywall work, carpentry, and related finish details. Work is handled with attention to measurements, alignment, durability, and the way the finished space will be used.</p>",
+                                "smartSyncDescFull": "<p><strong>Communication:</strong> Project contacts should know what is happening and when. From estimate to closeout, communication stays direct and practical: what is being done, what is needed next, and what conditions may affect schedule or scope.</p>",
+                                "hardwareDescFull": "<p><strong>Framing and support:</strong> For projects that require framing, hardware coordination, reinforcement, or light-gauge systems, the work is planned around the structure and use of the space. This helps commercial renovations, tenant improvements, and repairs come together cleanly and safely.</p>",
+                                "p2pEngineDesc": "<p><strong>Project management:</strong> The process centers on scope control, trade coordination, realistic scheduling, and jobsite order. That means documenting the work, planning materials, sequencing tasks, and staying responsive when field conditions change.</p>",
+                                "aiTranslationDesc": "<p><strong>Field craft:</strong> Joe Pereira Construction focuses on the practical details that make a buildout last: square framing, clean drywall transitions, solid carpentry, and finish work that fits the space. The goal is work that looks right, functions well, and supports the client's next step.</p>",
+                                "tier1DescFull": "<p><strong>General contracting:</strong> Commercial projects often require coordination across multiple moving parts. Joe Pereira Construction helps organize the work, communicate with project contacts, and keep the buildout aligned with the scope and site conditions.</p>",
+                                "tier2DescFull": "<p><strong>Carpentry and buildout:</strong> From interior improvements to repairs and finish details, carpentry work is handled with the practical mindset needed for occupied, active, or schedule-sensitive spaces.</p>",
+                                "tier3DescFull": "<p><strong>Drywall and framing:</strong> The company's public construction listings include drywall, carpentry contractors, and light-gauge framing. These services support commercial renovations, partition changes, wall systems, and space improvements.</p>",
+                                "phase1Desc": "<p><strong>Walkthrough:</strong> The first step is to understand the space, the client's goals, access limits, schedule expectations, and required scope. A clear start makes the work easier to price, plan, and execute.</p>",
+                                "phase2Desc": "<p><strong>Buildout:</strong> Once the scope is set, crews coordinate labor, materials, and daily progress. Carpentry, drywall, framing, and general construction tasks are handled with attention to safety, order, and communication.</p>",
+                                "phase3Desc": "<p><strong>Closeout:</strong> Finished work is reviewed, punch-list items are addressed, and the space is left ready for the client. The closeout stage protects the quality of the work and gives the client a clean handoff.</p>",
+                                "image1Alt": "Commercial construction planning and client needs overview for Joe Pereira Construction.",
+                                "image2Alt": "Joe Pereira Construction project solution and jobsite coordination overview.",
+                                "image3Alt": "Project planning, estimating, and coordination workflow.",
+                                "image4Alt": "Commercial carpentry and drywall finish work detail.",
+                                "image5Alt": "Jobsite scheduling, communication, and progress coordination process.",
+                                "image6Alt": "Light-gauge framing, structural hardware, and commercial reinforcement support.",
+                                "image7Alt": "Construction project management and field coordination system.",
+                                "image8Alt": "Craftsmanship detail for interior buildout, drywall, and carpentry services.",
+                                "image9Alt": "Commercial renovation and tenant improvement project type.",
+                                "image10Alt": "Carpentry, millwork, and framing project type.",
+                                "image11Alt": "Drywall, partitions, and light-gauge framing project type.",
+                                "image12Alt": "Walkthrough, estimating, and project scope phase.",
+                                "image13Alt": "Buildout, coordination, and field execution phase.",
+                                "image14Alt": "Final walkthrough, punch list, and project closeout phase."
+                },
+                "kea": {
+                                "logoAlt": "Logo di Joe Pereira Construction",
+                                "mainTitle": "Kontratista jeral na Pawtucket, Rhode Island",
+                                "tagline": "<i class=\"fas fa-building\"></i> Ta konstrui kalidadi • ta konstrui konfiansa • ta konstrui futurus",
+                                "tabPitch": "<i class=\"fas fa-chalkboard-user\"></i> Sirvisus i Pontus Forti",
+                                "tabTech": "<i class=\"fas fa-clipboard-check\"></i> Modu di Trabadju i Kredensiais",
+                                "offlineBadge": "<i class=\"fas fa-location-dot\"></i> Pawtucket, RI • Konstruson komersial • Karpintaria • Drywall • Light-gauge framing",
+                                "challengeTitle": "<i class=\"fas fa-bullseye\"></i> Kuzê ki Klienti Mesti",
+                                "challengeList": "<li><i class=\"fas fa-calendar-check\"></i> Eskopu klaru, prazu di konfiansa i ekipas ki rispeta lokal di obra.</li><li><i class=\"fas fa-ruler-combined\"></i> Karpintaria, drywall, framing i akabamentu ku presizon i durabilidadi.</li><li><i class=\"fas fa-handshake\"></i> Un kontratista lokal ki ta fala diretamenti i ta mantén obra na andamentu.</li>",
+                                "solutionTitle": "<i class=\"fas fa-helmet-safety\"></i> Modi ki Joe Pereira Construction ta Trabadja",
+                                "solutionList": "<li><i class=\"fas fa-clipboard-list\"></i> Nu ta kumesa ku visita, eskopu prátiku i planu pa lokal.</li><li><i class=\"fas fa-hammer\"></i> Ekipas ta foka na konstruson komersial, karpintaria, drywall i light-gauge framing.</li><li><i class=\"fas fa-comments\"></i> Donus i kontaktus di projetu ta resebi atualizason diretamenti.</li><li><i class=\"fas fa-shield-alt\"></i> Obra organizadu ku seguransa, durabilidadi, limpezu i konfiansa.</li>",
+                                "meshLifecycleTitle": "🏗️ Siklu di Vida di Projetu",
+                                "multihopTitle": "<i class=\"fas fa-clipboard-list\"></i> Vizita i Eskopu",
+                                "multihopDesc": "Eskopu klaru, prazu di konfiansa i ekipas koordinadu ta leba obra di vizita te entrega.",
+                                "offlineAITitle": "<i class=\"fas fa-hammer\"></i> Karpintaria, Drywall i Buildout",
+                                "offlineAIDesc": "Karpintaria komersial, drywall i akabamentu fetu ku atenson na struktura, prazu i kondison di lokal.",
+                                "smartSyncTitle": "<i class=\"fas fa-comments\"></i> Komunikason i Kronograma",
+                                "smartSyncDesc": "Klienti ta resebi komunikason diretamenti, atualizason di obra i entrega limpu.",
+                                "hardwareTitle": "<i class=\"fas fa-screwdriver-wrench\"></i> Framing i Suporti di Ferragens",
+                                "hardwareDesc": "Light-gauge framing, koordinason di ferragens i reforzu spesífiku pa buildout komersial.",
+                                "impactHighlight": "<i class=\"fas fa-check-circle\"></i> <strong>Vantaji lokal:</strong> Joe Pereira Construction, Inc. sta na Pawtucket i ten dékadas di speriensia na spasus komersial, renovason, interiôris i suporti struktural.",
+                                "scalableBadge": "<i class=\"fas fa-chart-line\"></i> Kontratista lokal stabelesidu • Biznes kumesa na 1996 • Enderesu na Pawtucket i telefoni diretamentu",
+                                "coreArchitectureTitle": "📋 Kapasidadis",
+                                "p2pEngineTitle": "<i class=\"fas fa-layer-group\"></i> Jeston di Projetu",
+                                "p2pEngineList": "<li><i class=\"fas fa-file-signature\"></i> Revizon di eskopu, alinhamentu di orsamentu i sikwensia prátiku</li><li><i class=\"fas fa-people-carry-box\"></i> Koordinason ku donus, jistoris di propriedadi i otus trades</li><li><i class=\"fas fa-broom\"></i> Lokal di obra limpu i organizadu di inisiu te fim</li>",
+                                "aiTranslationTitle": "<i class=\"fas fa-toolbox\"></i> Trabadju di Kampu i Akabamentu",
+                                "aiTranslationList": "<li><i class=\"fas fa-hammer\"></i> Karpintaria i suporti pa buildout interiôr</li><li><i class=\"fas fa-border-all\"></i> Drywall, divisórias, reparus i akabamentu</li><li><i class=\"fas fa-building-columns\"></i> Kontratason jeral i light-gauge framing pa nesesidadis komersial</li>",
+                                "investmentPhasesTitle": "💼 Tipus di Projetu",
+                                "tier1Price": "Komersial",
+                                "tier1Desc": "<strong>Kontratason Jeral</strong><br>Koordinason di konstruson komersial pa donus, jistoris di propriedadi i spasus di inquilinus na Rhode Island i arredor.",
+                                "tier2Price": "Karpintaria",
+                                "tier2Desc": "<strong>Karpintaria i Buildout</strong><br>Karpintaria interiôr, suporti di framing, reparus i detalhis pa spasu fika prontu i funsional.",
+                                "tier3Price": "Drywall i Framing",
+                                "tier3Desc": "<strong>Drywall + Light-Gauge Framing</strong><br>Divisórias, sistemas di paredi, drywall i suporti di framing pa renovason komersial.",
+                                "roadmapTitle": "📅 Prosessu di Konstruson",
+                                "phase1Title": "<i class=\"fas fa-magnifying-glass\"></i> Pasu 1 – Vizita",
+                                "phase1List": "<li>Revê lokal, objetivus, prazu i limitason</li><li>Konfirma enderesu, asesu i prioridadis</li><li>Prepara eskopu antis di obra kumesa</li>",
+                                "phase2Title": "<i class=\"fas fa-person-digging\"></i> Pasu 2 – Buildout",
+                                "phase2List": "<li>Koordena mão di obra, material i sikwensia</li><li>Fazi karpintaria, drywall, framing ô trabadju jeral</li><li>Mantén komunikason diretamenti duranti obra</li>",
+                                "phase3Title": "<i class=\"fas fa-flag-checkered\"></i> Pasu 3 – Entrega",
+                                "phase3List": "<li>Revê trabadju prontu ku kontaktu di projetu</li><li>Rezolvi itens di punch list rapidamenti</li><li>Dixa spasu limpu i prontu pa usu</li>",
+                                "hardwareNote": "<i class=\"fas fa-map-location-dot\"></i> Vizita ô odja mapa: 296 Beverage Hill Ave, Pawtucket, RI 02861-4481. Pa projetus, txoma (401) 728-8402.",
+                                "installPWA": "<i class=\"fas fa-download\"></i> Guarda página di kontaktu di Joe Pereira Construction",
+                                "footerNote": "<i class=\"fas fa-location-dot\"></i> Joe Pereira Construction, Inc. | 296 Beverage Hill Ave, Pawtucket, RI 02861-4481 | (401) 728-8402",
+                                "multiHopPropagation": "Mapa i Área di Sirvisu",
+                                "meshModalDesc": "<strong>Joe Pereira Construction, Inc.</strong><br>296 Beverage Hill Ave, Pawtucket, RI 02861-4481<br>Sirvisus di konstruson komersial, karpintaria, drywall i light-gauge framing a partir di Rhode Island.",
+                                "rangeInfo": "296 Beverage Hill Ave, Pawtucket, RI 02861-4481",
+                                "meshFooter": "Txoma (401) 728-8402 pa papia sobri bu projetu.",
+                                "challengeDesc": "<p><strong>Client challenge:</strong> Construction clients need more than labor — they need a contractor who understands the space, coordinates the details, and keeps work moving without surprises. Commercial interiors, repairs, drywall, carpentry, and framing all require clear planning before the first material arrives on site.</p>",
+                                "solutionDesc": "<p><strong>Our approach:</strong> Joe Pereira Construction, Inc. brings a practical, local, hands-on approach to construction work. The team is listed in public construction profiles for general contracting, commercial construction, carpentry contractors, drywall, and light-gauge framing. Every project is organized around a clear scope, jobsite coordination, dependable communication, and a finished result clients can trust.</p>",
+                                "multihopDescFull": "<p><strong>Walkthrough and scope:</strong> Good work begins with a clear understanding of the site. We review the condition of the space, access requirements, timing, materials, and the result the client expects. That early planning helps reduce change orders, delays, and avoidable confusion once work begins.</p>",
+                                "offlineAIDescFull": "<p><strong>Carpentry and drywall:</strong> The company supports interior buildouts, commercial repairs, wall systems, partitions, drywall work, carpentry, and related finish details. Work is handled with attention to measurements, alignment, durability, and the way the finished space will be used.</p>",
+                                "smartSyncDescFull": "<p><strong>Communication:</strong> Project contacts should know what is happening and when. From estimate to closeout, communication stays direct and practical: what is being done, what is needed next, and what conditions may affect schedule or scope.</p>",
+                                "hardwareDescFull": "<p><strong>Framing and support:</strong> For projects that require framing, hardware coordination, reinforcement, or light-gauge systems, the work is planned around the structure and use of the space. This helps commercial renovations, tenant improvements, and repairs come together cleanly and safely.</p>",
+                                "p2pEngineDesc": "<p><strong>Project management:</strong> The process centers on scope control, trade coordination, realistic scheduling, and jobsite order. That means documenting the work, planning materials, sequencing tasks, and staying responsive when field conditions change.</p>",
+                                "aiTranslationDesc": "<p><strong>Field craft:</strong> Joe Pereira Construction focuses on the practical details that make a buildout last: square framing, clean drywall transitions, solid carpentry, and finish work that fits the space. The goal is work that looks right, functions well, and supports the client's next step.</p>",
+                                "tier1DescFull": "<p><strong>General contracting:</strong> Commercial projects often require coordination across multiple moving parts. Joe Pereira Construction helps organize the work, communicate with project contacts, and keep the buildout aligned with the scope and site conditions.</p>",
+                                "tier2DescFull": "<p><strong>Carpentry and buildout:</strong> From interior improvements to repairs and finish details, carpentry work is handled with the practical mindset needed for occupied, active, or schedule-sensitive spaces.</p>",
+                                "tier3DescFull": "<p><strong>Drywall and framing:</strong> The company's public construction listings include drywall, carpentry contractors, and light-gauge framing. These services support commercial renovations, partition changes, wall systems, and space improvements.</p>",
+                                "phase1Desc": "<p><strong>Walkthrough:</strong> The first step is to understand the space, the client's goals, access limits, schedule expectations, and required scope. A clear start makes the work easier to price, plan, and execute.</p>",
+                                "phase2Desc": "<p><strong>Buildout:</strong> Once the scope is set, crews coordinate labor, materials, and daily progress. Carpentry, drywall, framing, and general construction tasks are handled with attention to safety, order, and communication.</p>",
+                                "phase3Desc": "<p><strong>Closeout:</strong> Finished work is reviewed, punch-list items are addressed, and the space is left ready for the client. The closeout stage protects the quality of the work and gives the client a clean handoff.</p>",
+                                "image1Alt": "Commercial construction planning and client needs overview for Joe Pereira Construction.",
+                                "image2Alt": "Joe Pereira Construction project solution and jobsite coordination overview.",
+                                "image3Alt": "Project planning, estimating, and coordination workflow.",
+                                "image4Alt": "Commercial carpentry and drywall finish work detail.",
+                                "image5Alt": "Jobsite scheduling, communication, and progress coordination process.",
+                                "image6Alt": "Light-gauge framing, structural hardware, and commercial reinforcement support.",
+                                "image7Alt": "Construction project management and field coordination system.",
+                                "image8Alt": "Craftsmanship detail for interior buildout, drywall, and carpentry services.",
+                                "image9Alt": "Commercial renovation and tenant improvement project type.",
+                                "image10Alt": "Carpentry, millwork, and framing project type.",
+                                "image11Alt": "Drywall, partitions, and light-gauge framing project type.",
+                                "image12Alt": "Walkthrough, estimating, and project scope phase.",
+                                "image13Alt": "Buildout, coordination, and field execution phase.",
+                                "image14Alt": "Final walkthrough, punch list, and project closeout phase."
+                },
+                "fr": {
+                                "logoAlt": "Logo de Joe Pereira Construction",
+                                "mainTitle": "Entrepreneur général à Pawtucket, Rhode Island",
+                                "tagline": "<i class=\"fas fa-building\"></i> Construire la qualité • Construire la confiance • Construire l’avenir",
+                                "tabPitch": "<i class=\"fas fa-chalkboard-user\"></i> Services et atouts",
+                                "tabTech": "<i class=\"fas fa-clipboard-check\"></i> Méthode de projet et références",
+                                "offlineBadge": "<i class=\"fas fa-location-dot\"></i> Pawtucket, RI • Construction commerciale • Menuiserie • Drywall • Ossature métallique légère",
+                                "challengeTitle": "<i class=\"fas fa-bullseye\"></i> Ce dont les clients ont besoin",
+                                "challengeList": "<li><i class=\"fas fa-calendar-check\"></i> Des portées claires, des délais fiables et des équipes respectueuses des sites actifs.</li><li><i class=\"fas fa-ruler-combined\"></i> Menuiserie, drywall, ossature et finitions précises et durables.</li><li><i class=\"fas fa-handshake\"></i> Un entrepreneur local qui communique directement et fait avancer le projet.</li>",
+                                "solutionTitle": "<i class=\"fas fa-helmet-safety\"></i> Comment Joe Pereira Construction travaille",
+                                "solutionList": "<li><i class=\"fas fa-clipboard-list\"></i> Nous commençons par une visite, une portée pratique et un plan adapté au site.</li><li><i class=\"fas fa-hammer\"></i> Les équipes interviennent en construction commerciale, menuiserie, drywall et ossature légère.</li><li><i class=\"fas fa-comments\"></i> Les propriétaires et contacts projet reçoivent des mises à jour directes de l’estimation à la clôture.</li><li><i class=\"fas fa-shield-alt\"></i> Le travail est organisé autour de la sécurité, la durabilité, l’exécution propre et la confiance.</li>",
+                                "meshLifecycleTitle": "🏗️ Cycle de vie du projet",
+                                "multihopTitle": "<i class=\"fas fa-clipboard-list\"></i> Visite et portée",
+                                "multihopDesc": "Des portées claires, des délais fiables et des équipes coordonnées gardent chaque chantier en mouvement jusqu’à la clôture.",
+                                "offlineAITitle": "<i class=\"fas fa-hammer\"></i> Menuiserie, drywall et aménagement",
+                                "offlineAIDesc": "Menuiserie commerciale, drywall et finitions exécutés avec attention à la structure, au calendrier et au site.",
+                                "smartSyncTitle": "<i class=\"fas fa-comments\"></i> Communication et calendrier",
+                                "smartSyncDesc": "Les clients reçoivent une communication directe, des mises à jour du chantier et une remise propre au fil du travail.",
+                                "hardwareTitle": "<i class=\"fas fa-screwdriver-wrench\"></i> Ossature et support matériel",
+                                "hardwareDesc": "Ossature métallique légère, coordination de quincaillerie et renforts spécifiques pour aménagements commerciaux.",
+                                "impactHighlight": "<i class=\"fas fa-check-circle\"></i> <strong>Avantage local :</strong> Joe Pereira Construction, Inc. est basée à Pawtucket et apporte des décennies d’expérience aux espaces commerciaux, rénovations, intérieurs et travaux de support structurel.",
+                                "scalableBadge": "<i class=\"fas fa-chart-line\"></i> Entrepreneur local établi • Entreprise lancée en 1996 • Adresse à Pawtucket et téléphone direct",
+                                "coreArchitectureTitle": "📋 Capacités",
+                                "p2pEngineTitle": "<i class=\"fas fa-layer-group\"></i> Gestion de projet",
+                                "p2pEngineList": "<li><i class=\"fas fa-file-signature\"></i> Revue de portée, alignement de devis et séquençage pratique</li><li><i class=\"fas fa-people-carry-box\"></i> Coordination avec propriétaires, gestionnaires et autres métiers</li><li><i class=\"fas fa-broom\"></i> Chantier propre et organisé du début à la fin</li>",
+                                "aiTranslationTitle": "<i class=\"fas fa-toolbox\"></i> Savoir-faire et finition",
+                                "aiTranslationList": "<li><i class=\"fas fa-hammer\"></i> Menuiserie et soutien aux aménagements intérieurs</li><li><i class=\"fas fa-border-all\"></i> Drywall, cloisons, réparations et finitions</li><li><i class=\"fas fa-building-columns\"></i> Entreprise générale et ossature légère pour besoins commerciaux</li>",
+                                "investmentPhasesTitle": "💼 Types de projet",
+                                "tier1Price": "Commercial",
+                                "tier1Desc": "<strong>Entreprise générale</strong><br>Coordination de construction commerciale pour propriétaires, gestionnaires et espaces locatifs dans le Rhode Island et la région.",
+                                "tier2Price": "Menuiserie",
+                                "tier2Desc": "<strong>Menuiserie et aménagement</strong><br>Menuiserie intérieure, support d’ossature, réparations et détails pour rendre l’espace fonctionnel et fini.",
+                                "tier3Price": "Drywall et ossature",
+                                "tier3Desc": "<strong>Drywall + ossature légère</strong><br>Cloisons, systèmes muraux, drywall et support d’ossature pour rénovations et améliorations commerciales.",
+                                "roadmapTitle": "📅 Processus de construction",
+                                "phase1Title": "<i class=\"fas fa-magnifying-glass\"></i> Étape 1 – Visite",
+                                "phase1List": "<li>Examiner le site, les objectifs, le calendrier et les contraintes</li><li>Confirmer l’adresse, l’accès et les priorités</li><li>Préparer la portée avant le début des travaux</li>",
+                                "phase2Title": "<i class=\"fas fa-person-digging\"></i> Étape 2 – Exécution",
+                                "phase2List": "<li>Coordonner main-d’œuvre, matériaux et séquence des métiers</li><li>Réaliser menuiserie, drywall, ossature ou travaux généraux</li><li>Maintenir une communication directe pendant le chantier</li>",
+                                "phase3Title": "<i class=\"fas fa-flag-checkered\"></i> Étape 3 – Clôture",
+                                "phase3List": "<li>Réviser le travail terminé avec le contact projet</li><li>Traiter rapidement la liste de corrections</li><li>Laisser l’espace propre et prêt à l’usage</li>",
+                                "hardwareNote": "<i class=\"fas fa-map-location-dot\"></i> Voir la carte : 296 Beverage Hill Ave, Pawtucket, RI 02861-4481. Pour les projets, appelez le (401) 728-8402.",
+                                "installPWA": "<i class=\"fas fa-download\"></i> Enregistrer la page contact de Joe Pereira Construction",
+                                "footerNote": "<i class=\"fas fa-location-dot\"></i> Joe Pereira Construction, Inc. | 296 Beverage Hill Ave, Pawtucket, RI 02861-4481 | (401) 728-8402",
+                                "multiHopPropagation": "Carte et zone de service",
+                                "meshModalDesc": "<strong>Joe Pereira Construction, Inc.</strong><br>296 Beverage Hill Ave, Pawtucket, RI 02861-4481<br>Services de construction commerciale, menuiserie, drywall et ossature légère depuis le Rhode Island.",
+                                "rangeInfo": "296 Beverage Hill Ave, Pawtucket, RI 02861-4481",
+                                "meshFooter": "Appelez le (401) 728-8402 pour discuter de votre projet.",
+                                "challengeDesc": "<p><strong>Défi client :</strong> Les clients ont besoin de plus que de la main-d’œuvre : ils ont besoin d’un entrepreneur qui comprend l’espace, coordonne les détails et fait avancer le travail sans surprise. Intérieurs commerciaux, réparations, drywall, menuiserie et ossature exigent une planification claire avant les matériaux.</p>",
+                                "solutionDesc": "<p><strong>Notre approche :</strong> Joe Pereira Construction, Inc. apporte une approche locale, pratique et directe. L’entreprise est listée dans des profils publics de construction pour entreprise générale, construction commerciale, menuiserie, drywall et ossature légère. Chaque projet est organisé autour d’une portée claire, d’une coordination de chantier, d’une communication fiable et d’un résultat de confiance.</p>",
+                                "multihopDescFull": "<p><strong>Visite et portée :</strong> Un bon travail commence par une compréhension claire du site. Nous examinons l’état de l’espace, l’accès, le calendrier, les matériaux et le résultat attendu. Cette planification réduit les changements, retards et confusions évitables.</p>",
+                                "offlineAIDescFull": "<p><strong>Menuiserie et drywall :</strong> L’entreprise soutient les aménagements intérieurs, réparations commerciales, systèmes muraux, cloisons, drywall, menuiserie et détails de finition. Le travail privilégie mesures, alignement, durabilité et usage réel de l’espace.</p>",
+                                "smartSyncDescFull": "<p><strong>Communication :</strong> Le contact projet doit savoir ce qui se passe et quand. De l’estimation à la clôture, la communication reste directe : ce qui est fait, ce qui vient ensuite et quelles conditions peuvent affecter le calendrier ou la portée.</p>",
+                                "hardwareDescFull": "<p><strong>Ossature et support :</strong> Pour les projets nécessitant ossature, quincaillerie, renforts ou systèmes légers, le travail est planifié selon la structure et l’usage de l’espace. Cela aide les rénovations commerciales et améliorations locatives à se terminer proprement et sûrement.</p>",
+                                "p2pEngineDesc": "<p><strong>Gestion de projet :</strong> Le processus se concentre sur le contrôle de la portée, la coordination des métiers, un calendrier réaliste et l’ordre du chantier : documentation, matériaux, séquence des tâches et réponse aux conditions de terrain.</p>",
+                                "aiTranslationDesc": "<p><strong>Savoir-faire :</strong> Joe Pereira Construction se concentre sur les détails qui font durer un aménagement : ossature d’aplomb, transitions drywall propres, menuiserie solide et finitions adaptées à l’espace.</p>",
+                                "tier1DescFull": "<p><strong>Entreprise générale :</strong> Les projets commerciaux comportent plusieurs éléments mobiles. Joe Pereira Construction aide à organiser le travail, communiquer avec les contacts et maintenir l’aménagement aligné à la portée et au site.</p>",
+                                "tier2DescFull": "<p><strong>Menuiserie et aménagement :</strong> Des améliorations intérieures aux réparations et détails finaux, la menuiserie est exécutée avec une approche pratique pour les espaces occupés, actifs ou sensibles au calendrier.</p>",
+                                "tier3DescFull": "<p><strong>Drywall et ossature :</strong> Les listes publiques de l’entreprise incluent drywall, entrepreneurs en menuiserie et ossature légère. Ces services soutiennent rénovations commerciales, changements de cloisons, systèmes muraux et améliorations d’espaces.</p>",
+                                "phase1Desc": "<p><strong>Visite :</strong> La première étape consiste à comprendre l’espace, les objectifs du client, les limites d’accès, le calendrier attendu et la portée requise. Un début clair facilite prix, planification et exécution.</p>",
+                                "phase2Desc": "<p><strong>Exécution :</strong> Une fois la portée définie, les équipes coordonnent main-d’œuvre, matériaux et progrès quotidien. Menuiserie, drywall, ossature et construction générale sont traités avec attention à la sécurité, l’ordre et la communication.</p>",
+                                "phase3Desc": "<p><strong>Clôture :</strong> Le travail fini est examiné, les corrections sont traitées et l’espace est laissé prêt pour le client. La clôture protège la qualité du travail et donne une remise propre.</p>",
+                                "image1Alt": "Aperçu de planification et des besoins client pour construction commerciale.",
+                                "image2Alt": "Aperçu de solution de projet et coordination de chantier de Joe Pereira Construction.",
+                                "image3Alt": "Flux de planification, estimation et coordination du projet.",
+                                "image4Alt": "Détail de menuiserie commerciale et finition drywall.",
+                                "image5Alt": "Processus de calendrier, communication et coordination de chantier.",
+                                "image6Alt": "Support d’ossature légère, quincaillerie structurelle et renfort commercial.",
+                                "image7Alt": "Système de gestion de projet et coordination terrain.",
+                                "image8Alt": "Détail de savoir-faire pour aménagement intérieur, drywall et menuiserie.",
+                                "image9Alt": "Type de projet de rénovation commerciale et amélioration locative.",
+                                "image10Alt": "Type de projet de menuiserie, boiserie et ossature.",
+                                "image11Alt": "Type de projet drywall, cloisons et ossature légère.",
+                                "image12Alt": "Phase de visite, estimation et définition de portée.",
+                                "image13Alt": "Phase d’aménagement, coordination et exécution terrain.",
+                                "image14Alt": "Phase de visite finale, punch list et clôture du projet."
+                }
+};
+
+            let currentLang = 'en';
+            const languageLabels = {
+                pt: 'Português',
+                kea: 'Kriolu',
+                en: 'English',
+                fr: 'Français'
+            };
+            const langSwitcher = document.querySelector('.lang-switcher');
+            const langToggle = document.querySelector('.lang-toggle');
+            const currentLanguageLabel = document.getElementById('current-language-label');
+            
+            function closeLanguageSwitcher() {
+                if (!langSwitcher || !langToggle) return;
+                langSwitcher.classList.remove('open');
+                langToggle.setAttribute('aria-expanded', 'false');
+            }
+            
+            function updateLanguageSwitcher(lang) {
+                document.querySelectorAll('.lang-option').forEach(btn => {
+                    btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+                });
+                if (currentLanguageLabel) {
+                    currentLanguageLabel.textContent = languageLabels[lang] || lang.toUpperCase();
+                }
+            }
+            
+            function applyLanguage(lang) {
+                currentLang = lang;
+                const t = translations[lang] || translations.en;
+                document.querySelectorAll('[data-i18n]').forEach(el => {
+                    const key = el.getAttribute('data-i18n');
+                    if (t[key]) el.textContent = t[key];
+                });
+                document.querySelectorAll('[data-i18n-html]').forEach(el => {
+                    const key = el.getAttribute('data-i18n-html');
+                    if (t[key]) el.innerHTML = t[key];
+                });
+                document.querySelectorAll('[data-i18n-alt]').forEach(el => {
+                    const key = el.getAttribute('data-i18n-alt');
+                    if (t[key]) el.setAttribute('alt', t[key]);
+                });
+                updateLanguageSwitcher(lang);
+                document.documentElement.lang = lang;
+                localStorage.setItem('preferredLanguage', lang);
+            }
+            
+            if (langToggle && langSwitcher) {
+                langToggle.addEventListener('click', (event) => {
+                    event.stopPropagation();
+                    const isOpen = langSwitcher.classList.toggle('open');
+                    langToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                });
+            }
+            
+            document.querySelectorAll('.lang-option').forEach(btn => {
+                btn.addEventListener('click', (event) => {
+                    event.stopPropagation();
+                    applyLanguage(btn.getAttribute('data-lang'));
+                    closeLanguageSwitcher();
+                });
+            });
+            
+            document.addEventListener('click', closeLanguageSwitcher);
+            document.addEventListener('keydown', (event) => {
+                if (event.key === 'Escape') closeLanguageSwitcher();
+            });
+            
+            applyLanguage(localStorage.getItem('preferredLanguage') || 'en');
+
+            // Tab switching
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const panes = document.querySelectorAll('.tab-pane');
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const tabId = btn.getAttribute('data-tab');
+                    panes.forEach(p => p.classList.remove('active-pane'));
+                    document.getElementById(tabId).classList.add('active-pane');
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                });
+            });
+
+
+            // Capability statement lightbox
+            const capabilityOpenBtn = document.getElementById('openCapabilityLightbox');
+            const capabilityLightbox = document.getElementById('capabilityLightbox');
+            const capabilityCloseBtn = document.getElementById('closeCapabilityLightbox');
+            const capabilityImage = document.getElementById('capabilityLightboxImage');
+            const capabilitySources = {
+                landscape: 'Joe_Pereira_Construction_Capability_Statement.png',
+                portrait: 'Joe_Pereira_Construction_Capability_Statement-Vert.png'
+            };
+
+            function getCapabilityImageSrc() {
+                return window.matchMedia('(orientation: portrait), (max-width: 760px)').matches
+                    ? capabilitySources.portrait
+                    : capabilitySources.landscape;
+            }
+
+            function refreshCapabilityImage() {
+                if (!capabilityImage) return;
+                const isPortrait = window.matchMedia('(orientation: portrait), (max-width: 760px)').matches;
+                capabilityImage.src = getCapabilityImageSrc();
+                capabilityImage.alt = isPortrait
+                    ? 'Vertical Joe Pereira Construction capability statement preview'
+                    : 'Horizontal Joe Pereira Construction capability statement preview';
+            }
+
+            function openCapabilityLightbox() {
+                if (!capabilityLightbox) return;
+                refreshCapabilityImage();
+                capabilityLightbox.classList.add('open');
+                capabilityLightbox.setAttribute('aria-hidden', 'false');
+                document.body.classList.add('lightbox-open');
+                if (capabilityCloseBtn) capabilityCloseBtn.focus();
+            }
+
+            function closeCapabilityLightbox() {
+                if (!capabilityLightbox) return;
+                capabilityLightbox.classList.remove('open');
+                capabilityLightbox.setAttribute('aria-hidden', 'true');
+                document.body.classList.remove('lightbox-open');
+                if (capabilityOpenBtn) capabilityOpenBtn.focus();
+            }
+
+            if (capabilityOpenBtn) capabilityOpenBtn.addEventListener('click', openCapabilityLightbox);
+            if (capabilityCloseBtn) capabilityCloseBtn.addEventListener('click', closeCapabilityLightbox);
+            if (capabilityLightbox) {
+                capabilityLightbox.addEventListener('click', (event) => {
+                    if (event.target === capabilityLightbox) closeCapabilityLightbox();
+                });
+            }
+            window.addEventListener('resize', () => {
+                if (capabilityLightbox && capabilityLightbox.classList.contains('open')) refreshCapabilityImage();
+            });
+            document.addEventListener('keydown', (event) => {
+                if (event.key === 'Escape' && capabilityLightbox && capabilityLightbox.classList.contains('open')) {
+                    closeCapabilityLightbox();
+                }
+            });
+
+            // PWA install
+            let deferredPrompt;
+            const installBanner = document.getElementById('pwaInstallBanner');
+            window.addEventListener('beforeinstallprompt', e => {
+                e.preventDefault();
+                deferredPrompt = e;
+                if (installBanner) installBanner.style.display = 'block';
+            });
+            if (installBanner) {
+                installBanner.addEventListener('click', async () => {
+                    if (deferredPrompt) {
+                        deferredPrompt.prompt();
+                        await deferredPrompt.userChoice;
+                        installBanner.style.display = 'none';
+                        deferredPrompt = null;
+                    }
+                });
+            }
+            window.addEventListener('appinstalled', () => {
+                if (installBanner) installBanner.style.display = 'none';
+                deferredPrompt = null;
+            });
+            if ('serviceWorker' in navigator) {
+                navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(console.log);
+            }
+        })();
+    </script>
+</body>
+</html>
